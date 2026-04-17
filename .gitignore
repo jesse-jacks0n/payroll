@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+
+# NuGet packages
+packages/
+nuget.exe
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.DotSettings.user
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.resharper
+
+# Database files
+*.db
+
+# Installer output
+installer_output/
+
